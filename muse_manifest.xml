@@ -1,0 +1,502 @@
+<manifest alg="2" build="2017.0.2.363" opt="true" iceEnabled="true" iceMarkupVersion="2" iceEnabledOptions="link,responsive,cachebuster,textStyling" exportTarget="other" domain="www.rometheme.net/muse/petro" resolutions="1x" timestamp="1495938659760">
+  <folder name="css">
+    <file name="site_global.css" crc="454079044"/>
+    <file name="master_a-master.css" crc="3925400990" ref="our-partners:services:project-detail:services-1:news:services-2:grid-bar:services-detail:sidebar:faq:news-detail:pages:contact:index:pricing-table:contact-us:homepage-2:404-page:get-a-queve:our-company:career:company-history:project:about-us:grid-layout:our-team"/>
+    <file name="nomq_preview_master_a-master.css" crc="58643913" ref="our-partners:services:project-detail:services-1:news:services-2:grid-bar:services-detail:sidebar:faq:news-detail:pages:contact:index:pricing-table:contact-us:homepage-2:404-page:get-a-queve:our-company:career:company-history:project:about-us:grid-layout:our-team"/>
+    <file name="our-partners.css" crc="3880839904" ref="our-partners"/>
+    <file name="nomq_our-partners.css" crc="483696888" ref="our-partners"/>
+    <file name="iefonts_our-partners.css" crc="3824530138" ref="our-partners"/>
+    <file name="services.css" crc="375135609" ref="services"/>
+    <file name="nomq_services.css" crc="184111783" ref="services"/>
+    <file name="iefonts_services.css" crc="3824530138" ref="services"/>
+    <file name="project-detail.css" crc="202418212" ref="project-detail"/>
+    <file name="nomq_project-detail.css" crc="359454192" ref="project-detail"/>
+    <file name="iefonts_project-detail.css" crc="3824530138" ref="project-detail"/>
+    <file name="services-1.css" crc="199422375" ref="services-1"/>
+    <file name="nomq_services-1.css" crc="21594303" ref="services-1"/>
+    <file name="iefonts_services-1.css" crc="3824530138" ref="services-1"/>
+    <file name="news.css" crc="375135609" ref="news"/>
+    <file name="nomq_news.css" crc="184111783" ref="news"/>
+    <file name="iefonts_news.css" crc="3824530138" ref="news"/>
+    <file name="services-2.css" crc="321949331" ref="services-2"/>
+    <file name="nomq_services-2.css" crc="3921874131" ref="services-2"/>
+    <file name="iefonts_services-2.css" crc="3824530138" ref="services-2"/>
+    <file name="grid-bar.css" crc="420047093" ref="grid-bar"/>
+    <file name="nomq_grid-bar.css" crc="451127079" ref="grid-bar"/>
+    <file name="iefonts_grid-bar.css" crc="3824530138" ref="grid-bar"/>
+    <file name="services-detail.css" crc="3820605839" ref="services-detail"/>
+    <file name="nomq_services-detail.css" crc="479434008" ref="services-detail"/>
+    <file name="iefonts_services-detail.css" crc="3824530138" ref="services-detail"/>
+    <file name="sidebar.css" crc="4124066740" ref="sidebar"/>
+    <file name="nomq_sidebar.css" crc="452536774" ref="sidebar"/>
+    <file name="iefonts_sidebar.css" crc="3824530138" ref="sidebar"/>
+    <file name="faq.css" crc="4004051998" ref="faq"/>
+    <file name="nomq_faq.css" crc="207866027" ref="faq"/>
+    <file name="iefonts_faq.css" crc="3824530138" ref="faq"/>
+    <file name="news-detail.css" crc="262162711" ref="news-detail"/>
+    <file name="nomq_news-detail.css" crc="3860987123" ref="news-detail"/>
+    <file name="iefonts_news-detail.css" crc="3824530138" ref="news-detail"/>
+    <file name="pages.css" crc="375135609" ref="pages"/>
+    <file name="nomq_pages.css" crc="184111783" ref="pages"/>
+    <file name="iefonts_pages.css" crc="3824530138" ref="pages"/>
+    <file name="contact.css" crc="375135609" ref="contact"/>
+    <file name="nomq_contact.css" crc="184111783" ref="contact"/>
+    <file name="iefonts_contact.css" crc="3824530138" ref="contact"/>
+    <file name="index.css" crc="3810553577" ref="index"/>
+    <file name="nomq_index.css" crc="237394989" ref="index"/>
+    <file name="iefonts_index.css" crc="3824530138" ref="index"/>
+    <file name="pricing-table.css" crc="3760317454" ref="pricing-table"/>
+    <file name="nomq_pricing-table.css" crc="4286189601" ref="pricing-table"/>
+    <file name="iefonts_pricing-table.css" crc="3824530138" ref="pricing-table"/>
+    <file name="contact-us.css" crc="3962997926" ref="contact-us"/>
+    <file name="nomq_contact-us.css" crc="452736325" ref="contact-us"/>
+    <file name="iefonts_contact-us.css" crc="3824530138" ref="contact-us"/>
+    <file name="homepage-2.css" crc="4271278191" ref="homepage-2"/>
+    <file name="nomq_homepage-2.css" crc="4110189479" ref="homepage-2"/>
+    <file name="iefonts_homepage-2.css" crc="3824530138" ref="homepage-2"/>
+    <file name="404-page.css" crc="3947562654" ref="404-page"/>
+    <file name="nomq_404-page.css" crc="3925346913" ref="404-page"/>
+    <file name="iefonts_404-page.css" crc="3824530138" ref="404-page"/>
+    <file name="get-a-queve.css" crc="167888637" ref="get-a-queve"/>
+    <file name="nomq_get-a-queve.css" crc="168534080" ref="get-a-queve"/>
+    <file name="iefonts_get-a-queve.css" crc="3824530138" ref="get-a-queve"/>
+    <file name="our-company.css" crc="4005486724" ref="our-company"/>
+    <file name="nomq_our-company.css" crc="362369443" ref="our-company"/>
+    <file name="iefonts_our-company.css" crc="3824530138" ref="our-company"/>
+    <file name="career.css" crc="425374717" ref="career"/>
+    <file name="nomq_career.css" crc="4029989795" ref="career"/>
+    <file name="iefonts_career.css" crc="3824530138" ref="career"/>
+    <file name="company-history.css" crc="296686248" ref="company-history"/>
+    <file name="nomq_company-history.css" crc="327453238" ref="company-history"/>
+    <file name="iefonts_company-history.css" crc="3824530138" ref="company-history"/>
+    <file name="project.css" crc="375135609" ref="project"/>
+    <file name="nomq_project.css" crc="184111783" ref="project"/>
+    <file name="iefonts_project.css" crc="3824530138" ref="project"/>
+    <file name="about-us.css" crc="375135609" ref="about-us"/>
+    <file name="nomq_about-us.css" crc="184111783" ref="about-us"/>
+    <file name="iefonts_about-us.css" crc="3824530138" ref="about-us"/>
+    <file name="grid-layout.css" crc="36575669" ref="grid-layout"/>
+    <file name="nomq_grid-layout.css" crc="36254561" ref="grid-layout"/>
+    <file name="iefonts_grid-layout.css" crc="3824530138" ref="grid-layout"/>
+    <file name="our-team.css" crc="3920717647" ref="our-team"/>
+    <file name="nomq_our-team.css" crc="329390459" ref="our-team"/>
+    <file name="iefonts_our-team.css" crc="3824530138" ref="our-team"/>
+  </folder>
+  <folder name="fonts">
+    <file name="fontawesome-webfont.woff" crc="462672289"/>
+    <file name="fontawesome-webfont.eot" crc="415170694"/>
+    <file name="fontawesome-webfont.svg" crc="3771442179"/>
+  </folder>
+  <folder name="scripts">
+    <file name="jquery-1.8.3.min.js" crc="209076791" ref="index:homepage-2:our-company:company-history:about-us:our-team:our-partners:services:services-1:services-2:services-detail:faq:pages:pricing-table:404-page:career:project:grid-layout:project-detail:news:grid-bar:sidebar:news-detail:contact:contact-us:get-a-queve"/>
+    <file name="museutils.js" crc="4232573551" ref="index:homepage-2:our-company:company-history:about-us:our-team:our-partners:services:services-1:services-2:services-detail:faq:pages:pricing-table:404-page:career:project:grid-layout:project-detail:news:grid-bar:sidebar:news-detail:contact:contact-us:get-a-queve"/>
+    <file name="whatinput.js" crc="86476730" ref="index:homepage-2:our-company:company-history:about-us:our-team:our-partners:services:services-1:services-2:services-detail:faq:pages:pricing-table:404-page:career:project:grid-layout:project-detail:news:grid-bar:sidebar:news-detail:contact:contact-us:get-a-queve"/>
+    <file name="museconfig.js" crc="4152223963" ref="index:homepage-2:our-company:company-history:about-us:our-team:our-partners:services:services-1:services-2:services-detail:faq:pages:pricing-table:404-page:career:project:grid-layout:project-detail:news:grid-bar:sidebar:news-detail:contact:contact-us:get-a-queve"/>
+    <file name="jquery.musemenu.js" crc="38860304" ref="index:homepage-2:our-company:company-history:about-us:our-team:our-partners:services:services-1:services-2:services-detail:faq:pages:pricing-table:404-page:career:project:grid-layout:project-detail:news:grid-bar:sidebar:news-detail:contact:contact-us:get-a-queve"/>
+    <file name="jquery.musepolyfill.bgsize.js" crc="3880853905" ref="index:homepage-2:our-company:company-history:our-team:our-partners:services-1:services-2:services-detail:faq:pricing-table:404-page:career:grid-layout:project-detail:grid-bar:sidebar:news-detail:contact-us:get-a-queve"/>
+    <file name="webpro.js" crc="3770351119" ref="index:homepage-2:our-company:company-history:about-us:our-team:our-partners:services:services-1:services-2:services-detail:faq:pages:pricing-table:404-page:career:project:grid-layout:project-detail:news:grid-bar:sidebar:news-detail:contact:contact-us:get-a-queve"/>
+    <file name="musewpslideshow.js" crc="4244742588" ref="index:homepage-2:our-company:company-history:about-us:our-team:our-partners:services:services-1:services-2:services-detail:faq:pages:pricing-table:404-page:career:project:grid-layout:project-detail:news:grid-bar:sidebar:news-detail:contact:contact-us:get-a-queve"/>
+    <file name="jquery.museoverlay.js" crc="432750910" ref="index:homepage-2:our-company:company-history:about-us:our-team:our-partners:services:services-1:services-2:services-detail:faq:pages:pricing-table:404-page:career:project:grid-layout:project-detail:news:grid-bar:sidebar:news-detail:contact:contact-us:get-a-queve"/>
+    <file name="touchswipe.js" crc="3912873526" ref="index:homepage-2:our-company:company-history:about-us:our-team:our-partners:services:services-1:services-2:services-detail:faq:pages:pricing-table:404-page:career:project:grid-layout:project-detail:news:grid-bar:sidebar:news-detail:contact:contact-us:get-a-queve"/>
+    <file name="jquery.watch.js" crc="3844535323" ref="index:homepage-2:our-company:company-history:about-us:our-team:our-partners:services:services-1:services-2:services-detail:faq:pages:pricing-table:404-page:career:project:grid-layout:project-detail:news:grid-bar:sidebar:news-detail:contact:contact-us:get-a-queve"/>
+    <file name="form_check.php" crc="3841221102" ref="index"/>
+    <file name="form_throttle.php" crc="4048049783" ref="index"/>
+    <file name="form_process.php" crc="3899230280" ref="index"/>
+    <file name="form-u20504.php" crc="4250784783" ref="index"/>
+    <file name="musewpdisclosure.js" crc="347705465" ref="index:homepage-2:our-company:company-history:about-us:our-team:our-partners:services:services-1:services-2:services-detail:faq:pages:pricing-table:404-page:career:project:grid-layout:project-detail:news:grid-bar:sidebar:news-detail:contact:contact-us:get-a-queve"/>
+    <file name="jquery.scrolleffects.js" crc="146279342" ref="index:homepage-2:our-company:company-history:about-us:our-team:our-partners:services:services-1:services-2:services-detail:faq:pages:pricing-table:404-page:career:project:grid-layout:project-detail:news:grid-bar:sidebar:news-detail:contact:contact-us:get-a-queve"/>
+    <file name="html5shiv.js" crc="4241844378" ref="index:homepage-2:our-company:company-history:about-us:our-team:our-partners:services:services-1:services-2:services-detail:faq:pages:pricing-table:404-page:career:project:grid-layout:project-detail:news:grid-bar:sidebar:news-detail:contact:contact-us:get-a-queve"/>
+    <file name="jquery.museresponsive.js" crc="433634197" ref="index:homepage-2:our-company:company-history:about-us:our-team:our-partners:services:services-1:services-2:services-detail:faq:pages:pricing-table:404-page:career:project:grid-layout:project-detail:news:grid-bar:sidebar:news-detail:contact:contact-us:get-a-queve"/>
+    <file name="require.js" crc="4234670167" ref="index:homepage-2:our-company:company-history:about-us:our-team:our-partners:services:services-1:services-2:services-detail:faq:pages:pricing-table:404-page:career:project:grid-layout:project-detail:news:grid-bar:sidebar:news-detail:contact:contact-us:get-a-queve"/>
+    <file name="form-u50730.php" crc="4063191646" ref="contact-us"/>
+    <file name="form-u50999.php" crc="196241213" ref="get-a-queve"/>
+  </folder>
+  <folder name="images">
+    <file name="blank.gif" crc="4208392903" ref="index:homepage-2:our-company:company-history:about-us:our-team:our-partners:services:services-1:services-2:services-detail:faq:pages:pricing-table:404-page:career:project:grid-layout:project-detail:news:grid-bar:sidebar:news-detail:contact:contact-us:get-a-queve"/>
+    <file name="icon_caret_down.gif" crc="163561618" ref="index">
+      <caption webpage="index" alt=""/>
+    </file>
+    <file name="logo.png" crc="137699468" ref="index">
+      <caption webpage="index" alt=""/>
+      <caption webpage="index" alt=""/>
+      <caption webpage="index" alt=""/>
+    </file>
+    <file name="loading.gif" crc="3815509949" ref="index:homepage-2"/>
+    <file name="director_img.jpg" crc="183105677" ref="index:our-company:our-team">
+      <caption webpage="index" alt=""/>
+    </file>
+    <file name="bg_overlay1.jpg" crc="4197837096" ref="index:homepage-2:our-company">
+      <caption webpage="index" alt=""/>
+    </file>
+    <file name="project_1.jpg" crc="4186112335" ref="index:homepage-2:grid-layout">
+      <caption webpage="index" alt=""/>
+    </file>
+    <file name="project_4.jpg" crc="485630999" ref="index:homepage-2:grid-layout">
+      <caption webpage="index" alt=""/>
+    </file>
+    <file name="project_7.jpg" crc="320062824" ref="index:homepage-2:grid-layout">
+      <caption webpage="index" alt=""/>
+    </file>
+    <file name="project_2.jpg" crc="3919115902" ref="index:homepage-2:grid-layout">
+      <caption webpage="index" alt=""/>
+    </file>
+    <file name="project_5.jpg" crc="4207931338" ref="index:homepage-2:grid-layout">
+      <caption webpage="index" alt=""/>
+    </file>
+    <file name="project_8.jpg" crc="4078782271" ref="index:homepage-2:grid-layout">
+      <caption webpage="index" alt=""/>
+    </file>
+    <file name="project_3.jpg" crc="356939678" ref="index:homepage-2:grid-layout">
+      <caption webpage="index" alt=""/>
+    </file>
+    <file name="project_6.jpg" crc="3919316777" ref="index:homepage-2:grid-layout">
+      <caption webpage="index" alt=""/>
+    </file>
+    <file name="project_9.jpg" crc="260267940" ref="index:homepage-2:grid-layout">
+      <caption webpage="index" alt=""/>
+    </file>
+    <file name="testimonial_1.jpg" crc="4095033664" ref="index">
+      <caption webpage="index" alt=""/>
+      <caption webpage="index" alt=""/>
+    </file>
+    <file name="testimonial_2.jpg" crc="3901251333" ref="index">
+      <caption webpage="index" alt=""/>
+      <caption webpage="index" alt=""/>
+    </file>
+    <file name="testimonial_3.jpg" crc="341742995" ref="index">
+      <caption webpage="index" alt=""/>
+      <caption webpage="index" alt=""/>
+    </file>
+    <file name="testimonial_4.jpg" crc="4049257260" ref="index">
+      <caption webpage="index" alt=""/>
+      <caption webpage="index" alt=""/>
+    </file>
+    <file name="news_1.jpg" crc="4216325756" ref="index:homepage-2:grid-bar">
+      <caption webpage="index" alt=""/>
+    </file>
+    <file name="icon_link-u24210-3-fr.png" crc="348150679" ref="index:homepage-2:grid-bar:sidebar"/>
+    <file name="icon_link-u24210-3-r-fr.png" crc="515524948" ref="index:homepage-2:grid-bar:sidebar"/>
+    <file name="news_2.jpg" crc="3811581619" ref="index:homepage-2:grid-bar">
+      <caption webpage="index" alt=""/>
+    </file>
+    <file name="news_3.jpg" crc="228205919" ref="index:homepage-2:grid-bar">
+      <caption webpage="index" alt=""/>
+    </file>
+    <file name="news_4.jpg" crc="101170661" ref="index:homepage-2:grid-bar">
+      <caption webpage="index" alt=""/>
+    </file>
+    <file name="partners-1.png" crc="3873790664" ref="index:homepage-2:our-partners">
+      <caption webpage="index" alt=""/>
+      <caption webpage="index" alt=""/>
+      <caption webpage="index" alt=""/>
+      <caption webpage="index" alt=""/>
+      <caption webpage="homepage-2" alt=""/>
+      <caption webpage="homepage-2" alt=""/>
+      <caption webpage="homepage-2" alt=""/>
+      <caption webpage="homepage-2" alt=""/>
+      <caption webpage="our-partners" alt=""/>
+      <caption webpage="our-partners" alt=""/>
+      <caption webpage="our-partners" alt=""/>
+      <caption webpage="our-partners" alt=""/>
+    </file>
+    <file name="partners-2.png" crc="4450400" ref="index:homepage-2:our-partners">
+      <caption webpage="index" alt=""/>
+      <caption webpage="index" alt=""/>
+      <caption webpage="index" alt=""/>
+      <caption webpage="index" alt=""/>
+      <caption webpage="homepage-2" alt=""/>
+      <caption webpage="homepage-2" alt=""/>
+      <caption webpage="homepage-2" alt=""/>
+      <caption webpage="homepage-2" alt=""/>
+      <caption webpage="our-partners" alt=""/>
+      <caption webpage="our-partners" alt=""/>
+      <caption webpage="our-partners" alt=""/>
+      <caption webpage="our-partners" alt=""/>
+    </file>
+    <file name="partners-3.png" crc="3910355844" ref="index:homepage-2:our-partners">
+      <caption webpage="index" alt=""/>
+      <caption webpage="index" alt=""/>
+      <caption webpage="index" alt=""/>
+      <caption webpage="index" alt=""/>
+      <caption webpage="homepage-2" alt=""/>
+      <caption webpage="homepage-2" alt=""/>
+      <caption webpage="homepage-2" alt=""/>
+      <caption webpage="homepage-2" alt=""/>
+      <caption webpage="our-partners" alt=""/>
+      <caption webpage="our-partners" alt=""/>
+      <caption webpage="our-partners" alt=""/>
+      <caption webpage="our-partners" alt=""/>
+    </file>
+    <file name="partners-4.png" crc="134374246" ref="index:homepage-2:our-partners">
+      <caption webpage="index" alt=""/>
+      <caption webpage="index" alt=""/>
+      <caption webpage="index" alt=""/>
+      <caption webpage="index" alt=""/>
+      <caption webpage="homepage-2" alt=""/>
+      <caption webpage="homepage-2" alt=""/>
+      <caption webpage="homepage-2" alt=""/>
+      <caption webpage="homepage-2" alt=""/>
+      <caption webpage="our-partners" alt=""/>
+      <caption webpage="our-partners" alt=""/>
+      <caption webpage="our-partners" alt=""/>
+      <caption webpage="our-partners" alt=""/>
+    </file>
+    <file name="icon_phone.png" crc="3911275807" ref="index">
+      <caption webpage="index" alt="CALL US NOW Office Telephone: +62 800 9000 123 Mobile: +62 800 9000 123"/>
+      <caption webpage="index" alt="CALL US NOW Office Telephone: +62 800 9000 123 Mobile: +62 800 9000 123"/>
+      <caption webpage="index" alt="CALL US NOW Office Telephone: +62 800 9000 123 Mobile: +62 800 9000 123"/>
+      <caption webpage="index" alt="CALL US NOW Office Telephone: +62 800 9000 123 Mobile: +62 800 9000 123"/>
+    </file>
+    <file name="icon_map.png" crc="193606165" ref="index">
+      <caption webpage="index" alt="COME VISIT US 99 S.t Jomblo Park Pekanbaru 28292. Indonesia"/>
+      <caption webpage="index" alt="COME VISIT US 99 S.t Jomblo Park Pekanbaru 28292. Indonesia"/>
+      <caption webpage="index" alt="COME VISIT US 99 S.t Jomblo Park Pekanbaru 28292. Indonesia"/>
+      <caption webpage="index" alt="COME VISIT US 99 S.t Jomblo Park Pekanbaru 28292. Indonesia"/>
+    </file>
+    <file name="icon_envelope.png" crc="4099017076" ref="index">
+      <caption webpage="index" alt="SEND US MESSAGE General: info@petro.com Sales: sales@petro.com"/>
+      <caption webpage="index" alt="SEND US MESSAGE General: info@petro.com Sales: sales@petro.com"/>
+      <caption webpage="index" alt="SEND US MESSAGE General: info@petro.com Sales: sales@petro.com"/>
+      <caption webpage="index" alt="SEND US MESSAGE General: info@petro.com Sales: sales@petro.com"/>
+    </file>
+    <file name="logo-light.png" crc="4062878288" ref="index">
+      <caption webpage="index" alt=""/>
+      <caption webpage="index" alt=""/>
+      <caption webpage="index" alt=""/>
+      <caption webpage="index" alt=""/>
+    </file>
+    <file name="bg_overlay1-u24179-fr.jpg" crc="113894629" ref="index:homepage-2:our-company"/>
+    <file name="bg_overlay1-u24179-fr2.jpg" crc="3771466307" ref="index:homepage-2"/>
+    <file name="news_2-u24215-fr.jpg" crc="4057936463" ref="index:homepage-2:grid-bar"/>
+    <file name="services_1.jpg" crc="4041620068" ref="homepage-2:services-2">
+      <caption webpage="homepage-2" alt=""/>
+    </file>
+    <file name="services_2.jpg" crc="203361818" ref="homepage-2:services-2">
+      <caption webpage="homepage-2" alt=""/>
+    </file>
+    <file name="services_3.jpg" crc="3821294586" ref="homepage-2:services-2">
+      <caption webpage="homepage-2" alt=""/>
+    </file>
+    <file name="services_4.jpg" crc="4103192700" ref="homepage-2:services-2">
+      <caption webpage="homepage-2" alt=""/>
+    </file>
+    <file name="services_5.jpg" crc="4121839205" ref="homepage-2:services-2">
+      <caption webpage="homepage-2" alt=""/>
+    </file>
+    <file name="services_6.jpg" crc="120116913" ref="homepage-2:services-2">
+      <caption webpage="homepage-2" alt=""/>
+    </file>
+    <file name="testimonial_1-u33304-fr.jpg" crc="189722241" ref="homepage-2"/>
+    <file name="testimonial_2-u33343-fr.jpg" crc="88947775" ref="homepage-2"/>
+    <file name="testimonial_3-u33382-fr.jpg" crc="110274872" ref="homepage-2"/>
+    <file name="testimonial_4-u33225-fr.jpg" crc="231294591" ref="homepage-2"/>
+    <file name="services_1-u32751-fr.jpg" crc="4170162846" ref="homepage-2:services-2"/>
+    <file name="services_2-u32755-fr.jpg" crc="3797299376" ref="homepage-2:services-2"/>
+    <file name="services_3-u32760-fr.jpg" crc="90329057" ref="homepage-2:services-2"/>
+    <file name="services_4-u32762-fr.jpg" crc="4162158351" ref="homepage-2:services-2"/>
+    <file name="services_5-u32766-fr.jpg" crc="139667979" ref="homepage-2:services-2"/>
+    <file name="services_6-u32770-fr.jpg" crc="3881086105" ref="homepage-2:services-2"/>
+    <file name="bg_overlay1-u33049-fr.jpg" crc="4074693920" ref="homepage-2:our-company"/>
+    <file name="banner_page_bg.jpg" crc="4067918171" ref="our-company:company-history:our-team:our-partners:services-1:services-2:services-detail:faq:pricing-table:404-page:career:grid-layout:project-detail:grid-bar:sidebar:news-detail:contact-us:get-a-queve">
+      <caption webpage="our-company" alt=""/>
+    </file>
+    <file name="our_miossion_img-u35203-fr.jpg" crc="336692560" ref="our-company"/>
+    <file name="why_choosing_thumb1.jpg" crc="239017604" ref="our-company">
+      <caption webpage="our-company" alt=""/>
+    </file>
+    <file name="why_choosing_thumb2.jpg" crc="2023880" ref="our-company">
+      <caption webpage="our-company" alt=""/>
+    </file>
+    <file name="why_choosing_thumb3.jpg" crc="3978251145" ref="our-company">
+      <caption webpage="our-company" alt=""/>
+    </file>
+    <file name="our_miossion_img.jpg" crc="319303195" ref="our-company">
+      <caption webpage="our-company" alt=""/>
+    </file>
+    <file name="our_miossion_img-u35203-fr2.jpg" crc="4069089644" ref="our-company"/>
+    <file name="why_choosing_thumb1-u35192-fr.jpg" crc="77170809" ref="our-company"/>
+    <file name="why_choosing_thumb2-u35325-fr.jpg" crc="4083058290" ref="our-company"/>
+    <file name="why_choosing_thumb3-u35364-fr.jpg" crc="193496113" ref="our-company"/>
+    <file name="our_history_slide1-u37195-fr.jpg" crc="4131481689" ref="company-history"/>
+    <file name="our_history_slide2-u37315-fr.jpg" crc="4207087142" ref="company-history"/>
+    <file name="our_history_slide3-u37335-fr.jpg" crc="291538002" ref="company-history"/>
+    <file name="timeline_history_img1.jpg" crc="68048778" ref="company-history">
+      <caption webpage="company-history" alt=""/>
+    </file>
+    <file name="timeline_history_img2.jpg" crc="470684237" ref="company-history">
+      <caption webpage="company-history" alt=""/>
+    </file>
+    <file name="timeline_history_img3.jpg" crc="4042545821" ref="company-history">
+      <caption webpage="company-history" alt=""/>
+    </file>
+    <file name="timeline_history_img4.jpg" crc="4068265757" ref="company-history">
+      <caption webpage="company-history" alt=""/>
+    </file>
+    <file name="our_history_slide1-u37195-fr2.jpg" crc="4129902233" ref="company-history"/>
+    <file name="our_history_slide2-u37315-fr2.jpg" crc="340666691" ref="company-history"/>
+    <file name="our_history_slide3-u37335-fr2.jpg" crc="381556988" ref="company-history"/>
+    <file name="our_history_slide1.jpg" crc="72284890" ref="company-history">
+      <caption webpage="company-history" alt=""/>
+    </file>
+    <file name="our_history_slide2.jpg" crc="3924477523" ref="company-history">
+      <caption webpage="company-history" alt=""/>
+    </file>
+    <file name="our_history_slide3.jpg" crc="4257220403" ref="company-history">
+      <caption webpage="company-history" alt=""/>
+    </file>
+    <file name="timeline_history_img1-u37406-fr.jpg" crc="302930438" ref="company-history"/>
+    <file name="timeline_history_img2-u37452-fr.jpg" crc="3942407744" ref="company-history"/>
+    <file name="timeline_history_img3-u37506-fr.jpg" crc="442112935" ref="company-history"/>
+    <file name="timeline_history_img4-u37563-fr.jpg" crc="482361837" ref="company-history"/>
+    <file name="our_history_slide1-u37195-fr3.jpg" crc="3912051390" ref="company-history"/>
+    <file name="our_history_slide2-u37315-fr3.jpg" crc="71306095" ref="company-history"/>
+    <file name="our_history_slide3-u37335-fr3.jpg" crc="534301720" ref="company-history"/>
+    <file name="team_img1.jpg" crc="3911965046" ref="our-team">
+      <caption webpage="our-team" alt=""/>
+    </file>
+    <file name="team_img2.jpg" crc="3973459259" ref="our-team">
+      <caption webpage="our-team" alt=""/>
+    </file>
+    <file name="team_img3.jpg" crc="260151145" ref="our-team">
+      <caption webpage="our-team" alt=""/>
+    </file>
+    <file name="team_img4.jpg" crc="84508584" ref="our-team">
+      <caption webpage="our-team" alt=""/>
+    </file>
+    <file name="partners-5.png" crc="3977592924" ref="our-partners">
+      <caption webpage="our-partners" alt=""/>
+      <caption webpage="our-partners" alt=""/>
+      <caption webpage="our-partners" alt=""/>
+      <caption webpage="our-partners" alt=""/>
+    </file>
+    <file name="partners-6.png" crc="4165150931" ref="our-partners">
+      <caption webpage="our-partners" alt=""/>
+      <caption webpage="our-partners" alt=""/>
+      <caption webpage="our-partners" alt=""/>
+      <caption webpage="our-partners" alt=""/>
+    </file>
+    <file name="services_detail_1.jpg" crc="27676838" ref="services-detail">
+      <caption webpage="services-detail" alt=""/>
+    </file>
+    <file name="icon_plus.gif" crc="189813983" ref="services-detail">
+      <caption webpage="services-detail" alt="How to editing this template?"/>
+      <caption webpage="services-detail" alt="How to editing this template?"/>
+      <caption webpage="services-detail" alt="How to editing this template?"/>
+      <caption webpage="services-detail" alt="What a different adaptive responsive with breakpoint?"/>
+      <caption webpage="services-detail" alt="What a different adaptive responsive with breakpoint?"/>
+      <caption webpage="services-detail" alt="What a different adaptive responsive with breakpoint?"/>
+      <caption webpage="services-detail" alt="Can i use this template for my clients?"/>
+      <caption webpage="services-detail" alt="Can i use this template for my clients?"/>
+      <caption webpage="services-detail" alt="Can i use this template for my clients?"/>
+      <caption webpage="services-detail" alt="How to change or import my data in Adobe Muse?"/>
+      <caption webpage="services-detail" alt="How to change or import my data in Adobe Muse?"/>
+      <caption webpage="services-detail" alt="How to change or import my data in Adobe Muse?"/>
+      <caption webpage="services-detail" alt="How to editing this template?"/>
+      <caption webpage="services-detail" alt="How to editing this template?"/>
+      <caption webpage="services-detail" alt="How to editing this template?"/>
+      <caption webpage="services-detail" alt="What a different adaptive responsive with breakpoint?"/>
+      <caption webpage="services-detail" alt="What a different adaptive responsive with breakpoint?"/>
+      <caption webpage="services-detail" alt="What a different adaptive responsive with breakpoint?"/>
+      <caption webpage="services-detail" alt="Can i use this template for my clients?"/>
+      <caption webpage="services-detail" alt="Can i use this template for my clients?"/>
+      <caption webpage="services-detail" alt="Can i use this template for my clients?"/>
+      <caption webpage="services-detail" alt="How to change or import my data in Adobe Muse?"/>
+      <caption webpage="services-detail" alt="How to change or import my data in Adobe Muse?"/>
+      <caption webpage="services-detail" alt="How to change or import my data in Adobe Muse?"/>
+      <caption webpage="services-detail" alt="How to editing this template?"/>
+      <caption webpage="services-detail" alt="How to editing this template?"/>
+      <caption webpage="services-detail" alt="How to editing this template?"/>
+      <caption webpage="services-detail" alt="What a different adaptive responsive with breakpoint?"/>
+      <caption webpage="services-detail" alt="What a different adaptive responsive with breakpoint?"/>
+      <caption webpage="services-detail" alt="What a different adaptive responsive with breakpoint?"/>
+      <caption webpage="services-detail" alt="Can i use this template for my clients?"/>
+      <caption webpage="services-detail" alt="Can i use this template for my clients?"/>
+      <caption webpage="services-detail" alt="Can i use this template for my clients?"/>
+      <caption webpage="services-detail" alt="How to change or import my data in Adobe Muse?"/>
+      <caption webpage="services-detail" alt="How to change or import my data in Adobe Muse?"/>
+      <caption webpage="services-detail" alt="How to change or import my data in Adobe Muse?"/>
+      <caption webpage="services-detail" alt="How to editing this template?"/>
+      <caption webpage="services-detail" alt="How to editing this template?"/>
+      <caption webpage="services-detail" alt="How to editing this template?"/>
+      <caption webpage="services-detail" alt="What a different adaptive responsive with breakpoint?"/>
+      <caption webpage="services-detail" alt="What a different adaptive responsive with breakpoint?"/>
+      <caption webpage="services-detail" alt="What a different adaptive responsive with breakpoint?"/>
+      <caption webpage="services-detail" alt="Can i use this template for my clients?"/>
+      <caption webpage="services-detail" alt="Can i use this template for my clients?"/>
+      <caption webpage="services-detail" alt="Can i use this template for my clients?"/>
+      <caption webpage="services-detail" alt="How to change or import my data in Adobe Muse?"/>
+      <caption webpage="services-detail" alt="How to change or import my data in Adobe Muse?"/>
+      <caption webpage="services-detail" alt="How to change or import my data in Adobe Muse?"/>
+    </file>
+    <file name="icon_minus.gif" crc="170714437" ref="services-detail">
+      <caption webpage="services-detail" alt="How to editing this template?"/>
+      <caption webpage="services-detail" alt="What a different adaptive responsive with breakpoint?"/>
+      <caption webpage="services-detail" alt="Can i use this template for my clients?"/>
+      <caption webpage="services-detail" alt="How to change or import my data in Adobe Muse?"/>
+      <caption webpage="services-detail" alt="How to editing this template?"/>
+      <caption webpage="services-detail" alt="What a different adaptive responsive with breakpoint?"/>
+      <caption webpage="services-detail" alt="Can i use this template for my clients?"/>
+      <caption webpage="services-detail" alt="How to change or import my data in Adobe Muse?"/>
+      <caption webpage="services-detail" alt="How to editing this template?"/>
+      <caption webpage="services-detail" alt="What a different adaptive responsive with breakpoint?"/>
+      <caption webpage="services-detail" alt="Can i use this template for my clients?"/>
+      <caption webpage="services-detail" alt="How to change or import my data in Adobe Muse?"/>
+      <caption webpage="services-detail" alt="How to editing this template?"/>
+      <caption webpage="services-detail" alt="What a different adaptive responsive with breakpoint?"/>
+      <caption webpage="services-detail" alt="Can i use this template for my clients?"/>
+      <caption webpage="services-detail" alt="How to change or import my data in Adobe Muse?"/>
+    </file>
+    <file name="services_detail_1-u42908-fr.jpg" crc="79458059" ref="services-detail"/>
+    <file name="director_img-u44757-fr.jpg" crc="3939691168" ref="404-page"/>
+    <file name="project_detail_1.jpg" crc="27676838" ref="project-detail">
+      <caption webpage="project-detail" alt=""/>
+    </file>
+    <file name="project_detail_1-u47809-fr.jpg" crc="79458059" ref="project-detail"/>
+    <file name="news_5.jpg" crc="477327650" ref="grid-bar">
+      <caption webpage="grid-bar" alt=""/>
+    </file>
+    <file name="news_6.jpg" crc="285630846" ref="grid-bar">
+      <caption webpage="grid-bar" alt=""/>
+    </file>
+    <file name="news_6-u48847-fr.jpg" crc="264061889" ref="grid-bar"/>
+    <file name="news_detail_1.jpg" crc="27676838" ref="sidebar:news-detail">
+      <caption webpage="sidebar" alt=""/>
+    </file>
+    <file name="news_detail_2.jpg" crc="27676838" ref="sidebar">
+      <caption webpage="sidebar" alt=""/>
+    </file>
+    <file name="news_detail_3.jpg" crc="27676838" ref="sidebar">
+      <caption webpage="sidebar" alt=""/>
+    </file>
+    <file name="news_detail_1-u49233-fr.jpg" crc="416185140" ref="sidebar"/>
+    <file name="news_detail_2-u49295-fr.jpg" crc="416185140" ref="sidebar"/>
+    <file name="news_detail_3-u49377-fr.jpg" crc="416185140" ref="sidebar"/>
+    <file name="news_detail_1-u49690-fr.jpg" crc="79458059" ref="news-detail"/>
+  </folder>
+  <file name="index.html" crc="4114077446" seo="true" mt="1495938579464" redirect="true"/>
+  <file name="homepage-2.html" crc="4141101017" seo="true" mt="1495938579463" redirect="true"/>
+  <file name="our-company.html" crc="293130016" seo="true" mt="1495937072615" redirect="true"/>
+  <file name="company-history.html" crc="505968535" seo="true" mt="1495937341067" redirect="true"/>
+  <file name="about-us.html" crc="4169408428" seo="true" mt="1495773207381" redirect="true"/>
+  <file name="our-team.html" crc="245107848" seo="true" mt="1495937451972" redirect="true"/>
+  <file name="our-partners.html" crc="3844772354" seo="true" mt="1495936905469" redirect="true"/>
+  <file name="services.html" crc="3825777200" seo="true" mt="1495773207381" redirect="true"/>
+  <file name="services-1.html" crc="73478557" seo="true" mt="1495936905465" redirect="true"/>
+  <file name="services-2.html" crc="399742768" seo="true" mt="1495937509157" redirect="true"/>
+  <file name="services-detail.html" crc="4264327652" seo="true" mt="1495937565519" redirect="true"/>
+  <file name="faq.html" crc="4043745726" seo="true" mt="1495936905467" redirect="true"/>
+  <file name="pages.html" crc="94085583" seo="true" mt="1495773207381" redirect="true"/>
+  <file name="pricing-table.html" crc="149544203" seo="true" mt="1495936905467" redirect="true"/>
+  <file name="404-page.html" crc="3889942654" seo="true" mt="1495936905461" redirect="true"/>
+  <file name="career.html" crc="3886121343" seo="true" mt="1495936905459" redirect="true"/>
+  <file name="project.html" crc="456862685" seo="true" mt="1495773207381" redirect="true"/>
+  <file name="grid-layout.html" crc="3878676971" seo="true" mt="1495937665333" redirect="true"/>
+  <file name="project-detail.html" crc="412714722" seo="true" mt="1495937700735" redirect="true"/>
+  <file name="news.html" crc="123694895" seo="true" mt="1495773207381" redirect="true"/>
+  <file name="grid-bar.html" crc="49875775" seo="true" mt="1495938394918" redirect="true"/>
+  <file name="sidebar.html" crc="80971065" seo="true" mt="1495938503193" redirect="true"/>
+  <file name="news-detail.html" crc="4271774900" seo="true" mt="1495938517873" redirect="true"/>
+  <file name="contact.html" crc="102357912" seo="true" mt="1495773207381" redirect="true"/>
+  <file name="contact-us.html" crc="382458357" seo="true" mt="1495936905471" redirect="true"/>
+  <file name="get-a-queve.html" crc="283575887" seo="true" mt="1495936905458" redirect="true"/>
+</manifest>
